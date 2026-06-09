@@ -9,8 +9,6 @@
 	              gcc -c funciones.c -o funciones.o -Wall
 	Linkeo:       gcc main.o funciones.o -o ejecutable -Wall
 	Ejecución:    ./ejecutable
-
-  Repositorio: 
 */
 
 
